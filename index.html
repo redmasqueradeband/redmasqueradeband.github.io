@@ -1,333 +1,159 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>A Quiet Collapse :: Forum Index</title>
-<link rel="stylesheet" href="css/style.css">
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-KtlrOPVQtyEWGdadQQZOpYNzN4MdmHfDSeeDmX0wHeY='; style-src 'self'; font-src 'self'; img-src 'self' data: blob:; media-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'; object-src 'none'; manifest-src 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Red Masquerade — Press Kit</title>
+<meta name="description" content="Red Masquerade, progressive metal from Bologna, Italy. New album: A Quiet Collapse.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Red Masquerade">
+<meta property="og:description" content="Progressive metal from Bologna, Italy.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://redmasqueradeband.github.io/assets/logo-still.png">
+<meta property="og:url" content="https://redmasqueradeband.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://redmasqueradeband.github.io/">
+<link rel="icon" href="assets/logo-poster.jpg">
+
+<!-- Content (links, emails, members, videos, merch) is edited in assets/js/config.js -->
+<script src="assets/js/config.js"></script>
+
+<link rel="stylesheet" href="assets/css/site.css">
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.min.js","three/addons/":"./vendor/three/"}}</script>
 </head>
 <body>
-<div class="wrap">
 
-  <div class="masthead">
-    <div class="static">
-      members online: <b>3</b><br>
-      registered users: <b>4,812</b><br>
-      server time: 03:41 AM
-    </div>
-    <div class="title-row">
-      <img src="images/ui/spark.gif" width="36" height="36" alt="">
-      <div>
-        <h1>A QUIET COLLAPSE</h1>
-        <p class="tag">A web page by RED MASQUERADE. &quot;Blind&quot; out on November 6th.</p>
+<header class="bar" id="bar">
+  <a class="mark" href="#top">Red <b>Masquerade</b></a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav">
+    <a href="#about">About</a>
+    <a href="#aqc">AQC</a>
+    <a href="#videos">Videos</a>
+    <a href="#merch">Merch</a>
+    <a href="#contacts">Contacts</a>
+  </nav>
+</header>
+
+<main id="top">
+  <!-- LANDING -->
+  <div class="hero">
+    <div>
+      <h1 class="logo"><span class="lv">
+        <!-- idle loop (logo + sporadic glitches) sits underneath; the intro plays once on top, then hands over -->
+        <video id="logoIdle" muted loop playsinline preload="auto" aria-hidden="true"><source src="assets/logo-idle.webm" type="video/webm"><source src="assets/logo-idle.mp4" type="video/mp4"></video>
+        <video id="logoVid" autoplay muted playsinline preload="auto" poster="assets/logo-poster.jpg" aria-label="Red Masquerade"><source src="assets/logo-anim.webm" type="video/webm"><source src="assets/logo-anim.mp4" type="video/mp4"><img src="assets/logo-anim.gif" alt="Red Masquerade"></video>
+      </span></h1>
+      <p class="tag"><b class="nw">Progressive metal</b> <span>/</span> <b class="nw">Bologna, Italy</b></p>
+      <div class="cta">
+        <a class="btn primary" data-link="spotify" href="#">Listen on Spotify</a>
+        <a class="btn ghost" href="#aqc">A Quiet Collapse</a>
       </div>
     </div>
   </div>
 
-  <div class="ticker-wrap">
-    <span class="ticker">⚡ new ID request posted in Board ID &amp; Identification Help &nbsp;&nbsp;&nbsp; ⚡ reminder: photograph BOTH sides of a board before you clean it &nbsp;&nbsp;&nbsp; ⚡ site running on donated bandwidth, thank you for your patience &nbsp;&nbsp;&nbsp; ⚡ Master List thread updated this week &nbsp;&nbsp;&nbsp;</span>
-  </div>
-
-  <div class="navbar">
-    <a href="index.html">Forum Index</a>
-    <a href="thread-unavailable.html">Search</a>
-    <a href="thread-unavailable.html">Members</a>
-    <a href="thread-unavailable.html">FAQ</a>
-    <a href="thread-unavailable.html">Gallery</a>
-    <span class="right">Logged in as <b>guest</b> &middot; <a href="thread-unavailable.html">Log in</a></span>
-  </div>
-
-  <div class="crumb">You are here: <a href="index.html">Forum Index</a></div>
-
-  <div class="statstrip">
-    <div class="statbox" style="--c:#c9a227"><div class="n">4,812</div><div class="l">members</div></div>
-    <div class="statbox" style="--c:#1f8a8d"><div class="n">18,940</div><div class="l">threads</div></div>
-    <div class="statbox" style="--c:#c07a1e"><div class="n">189,204</div><div class="l">posts</div></div>
-    <div class="statbox" style="--c:#7a4fa0"><div class="n">marika_m</div><div class="l">newest member</div></div>
-  </div>
-
-  <div class="panel">
-    <div class="panel-head" style="--accent:#1f8a8d">
-      <span><span class="folder-icon" style="--fc:#1f8a8d"></span> Board ID &amp; Identification Help</span>
-      <span class="sub">unknown boards, chip markings, "what is this thing"</span>
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="r intro">
+        <p class="eyebrow">About</p>
+        <h2 class="glitch" data-text="Red Masquerade">Red Masquerade</h2>
+        <p class="lead">We're a progressive metal band from Bologna. We started in 2012 and took our name from Edgar Allan Poe's <em>The Masque of the Red Death</em>.</p>
+        <p class="muted mt-18">Our first album, <em>The Seventh Room</em> (2018), was symphonic metal. After almost eight years without releases we came back heavier, with seven-string guitars and low tunings. <em>A Quiet Collapse</em> is the new album.</p>
+      </div>
+      <div class="members" id="members"></div>
     </div>
-    <table class="boardlist">
-      <tr>
-        <th style="width:auto">Topic</th>
-        <th class="num">Replies</th>
-        <th class="num">Views</th>
-        <th class="lastpost">Last Post</th>
-      </tr>
-      <tr>
-        <td>
-          <img class="badge-icon" src="images/ui/new.gif" width="44" height="20" alt="new">
-          <div class="ttitle"><a href="thread-unavailable.html">ID help: mystery daughterboard pulled from an 80s industrial control unit</a></div>
-          <div class="tmeta">started by danio111 in Board ID &amp; Identification Help</div>
-        </td>
-        <td class="num">3</td>
-        <td class="num">61</td>
-        <td class="lastpost">by matthieu616<br>6 hrs ago</td>
-      </tr>
-      <tr>
-        <td>
-          <div class="ttitle"><a href="thread-unavailable.html">Gold vs tin plated contacts — worth the desoldering hassle to swap connectors?</a></div>
-          <div class="tmeta">started by unvecchio!</div>
-        </td>
-        <td class="num">11</td>
-        <td class="num">2,904</td>
-        <td class="lastpost">by matthieu616<br>2 days ago</td>
-      </tr>
-      <tr>
-        <td>
-          <div class="ttitle"><a href="thread-unavailable.html">Anyone recognize this chip package? No markings survived the corrosion</a></div>
-          <div class="tmeta">started by claudia_sm</div>
-        </td>
-        <td class="num">6</td>
-        <td class="num">412</td>
-        <td class="lastpost">by hector_skull_89<br>4 days ago</td>
-      </tr>
-    </table>
-  </div>
+  </section>
 
-  <div style="height:14px"></div>
-
-  <div class="panel">
-    <div class="panel-head" style="--accent:#c07a1e">
-      <span><span class="folder-icon" style="--fc:#c07a1e"></span> Field Finds &amp; Salvage</span>
-      <span class="sub">what you dug up, where, and what happened after</span>
+  <!-- AQC -->
+  <section id="aqc">
+    <div class="wrap">
+      <p class="eyebrow r">New album</p>
+      <h2 class="glitch r" data-text="A Quiet Collapse">A Quiet Collapse</h2>
+      <div class="r mt-34">
+        <div class="dp3d" id="dp3d"><div class="fallback"></div></div>
+        <div class="dp-ctrl">
+          <button class="chip on" data-view="front">Front</button>
+          <button class="chip" data-view="back">Back</button>
+          <button class="chip" data-view="open">Open</button>
+          <button class="chip" data-view="booklet">Booklet</button>
+        </div>
+        <p class="dp-hint" id="dpHint">Drag to rotate · pinch or scroll to zoom</p>
+      </div>
+      <div class="bk-modal" id="booklet" role="dialog" aria-label="Booklet">
+        <button class="chip x" id="bkClose">Close</button>
+        <p class="eyebrow">Booklet</p>
+        <div class="bk-stage" id="bkStage"><div class="bk" id="bk"></div></div>
+        <div class="bk-ctrl">
+          <button class="chip" id="bkPrev" aria-label="Previous page">←</button>
+          <span class="bk-count" id="bkCount"></span>
+          <button class="chip" id="bkNext" aria-label="Next page">→</button>
+        </div>
+        <p class="dp-hint">Swipe or use the arrows. Tap a page to read it full size.</p>
+      </div>
     </div>
-    <table class="boardlist">
-      <tr>
-        <th style="width:auto">Topic</th>
-        <th class="num">Replies</th>
-        <th class="num">Views</th>
-        <th class="lastpost">Last Post</th>
-      </tr>
-      <tr class="pinned">
-        <td>
-          <span class="pin-tag">PINNED</span><span class="locked-tag">LOCKED</span>
-          <img class="badge-icon" src="images/ui/hot.gif" width="46" height="18" alt="hot">
-          <div class="ttitle"><a href="thread.html">Found this in my late grandfather's things — anyone know what this board actually is? (photos inside)</a></div>
-          <div class="tmeta">started by [deleted] in Field Finds &amp; Salvage</div>
-        </td>
-        <td class="num">6</td>
-        <td class="num">14,382</td>
-        <td class="lastpost">by [deleted]<br>3 yrs ago</td>
-      </tr>
-      <tr class="pinned">
-        <td>
-          <span class="pin-tag">PINNED</span>
-          <img class="badge-icon" src="images/ui/hot.gif" width="46" height="18" alt="hot">
-          <div class="ttitle"><a href="masterlist.html">Master list: known "Class-A247" finds (updated irregularly, read before posting)</a></div>
-          <div class="tmeta">maintained by hector_skull_89 in Field Finds &amp; Salvage</div>
-        </td>
-        <td class="num">58</td>
-        <td class="num">61,110</td>
-        <td class="lastpost">by hector_skull_89<br>1 week ago</td>
-      </tr>
-      <tr>
-        <td>
-          <div class="ttitle"><a href="thread-glow-ohm.html">component ID: estate sale find, "glowing PCB", help identifying manufacturer</a></div>
-          <div class="tmeta">started by gae_8 &middot; <span class="locked-tag" style="font-size:8px;">LOCKED</span></div>
-        </td>
-        <td class="num">4</td>
-        <td class="num">2,230</td>
-        <td class="lastpost">by hector_skull_89<br>2019</td>
-      </tr>
-      <tr>
-        <td>
-          <div class="ttitle"><a href="thread-glow-dee.html">warning?? bought a box lot, one board in it is glowing card, freaking out a little ngl</a></div>
-          <div class="tmeta">started by claudia_sm &middot; <span class="locked-tag" style="font-size:8px;">LOCKED</span></div>
-        </td>
-        <td class="num">5</td>
-        <td class="num">890</td>
-        <td class="lastpost">by hector_skull_89<br>2016</td>
-      </tr>
-      <tr>
-        <td>
-          <img class="badge-icon" src="images/ui/hot.gif" width="46" height="18" alt="hot">
-          <div class="ttitle"><a href="thread-glow-hal.html">purple glow coming from an old board in my basement — is this normal??</a></div>
-          <div class="tmeta">started by danio111 &middot; <span class="locked-tag" style="font-size:8px;">LOCKED</span></div>
-        </td>
-        <td class="num">9</td>
-        <td class="num">3,110</td>
-        <td class="lastpost">by hector_skull_89<br>2013</td>
-      </tr>
-      <tr>
-        <td>
-          <div class="ttitle"><a href="thread-glow-kilovolt.html">anyone's board hum + glow violet in the dark? need answers, not a joke post</a></div>
-          <div class="tmeta">started by unvecchio! &middot; <span class="locked-tag" style="font-size:8px;">LOCKED</span></div>
-        </td>
-        <td class="num">7</td>
-        <td class="num">1,540</td>
-        <td class="lastpost">by hector_skull_89<br>2009</td>
-      </tr>
-      <tr>
-        <td>
-          <div class="ttitle"><a href="thread-unavailable.html">ID request: rusted panel found near old relay station, symbols don't match anything I've catalogued</a></div>
-          <div class="tmeta">started by unvecchio!</div>
-        </td>
-        <td class="num">11</td>
-        <td class="num">2,904</td>
-        <td class="lastpost">by matthieu616<br>2 days ago</td>
-      </tr>
-      <tr>
-        <td>
-          <div class="ttitle"><a href="thread-unavailable.html">my uncle's radio picks up something at 3am that isn't static. recorded it.</a></div>
-          <div class="tmeta">started by claudia_sm</div>
-        </td>
-        <td class="num">27</td>
-        <td class="num">8,455</td>
-        <td class="lastpost">by marika_m<br>2 weeks ago</td>
-      </tr>
-    </table>
-  </div>
+  </section>
 
-  <div style="height:14px"></div>
-
-  <div class="panel">
-    <div class="panel-head" style="--accent:#3c8a4a">
-      <span><span class="folder-icon" style="--fc:#3c8a4a"></span> Restoration &amp; Repair</span>
-      <span class="sub">bringing dead boards back, cleaning logs, before/after</span>
+  <!-- VIDEOS -->
+  <section id="videos">
+    <div class="wrap">
+      <div class="r">
+        <p class="eyebrow">Videos</p>
+        <h2 class="glitch" data-text="Music videos">Music videos</h2>
+      </div>
+      <div class="videos" id="videoGrid"></div>
     </div>
-    <table class="boardlist">
-      <tr>
-        <th style="width:auto">Topic</th>
-        <th class="num">Replies</th>
-        <th class="num">Views</th>
-        <th class="lastpost">Last Post</th>
-      </tr>
-      <tr>
-        <td>
-          <img class="badge-icon" src="images/ui/new.gif" width="44" height="20" alt="new">
-          <div class="ttitle"><a href="thread-unavailable.html">Cleaned up a water-damaged Apple II board, before/after photos</a></div>
-          <div class="tmeta">started by marika_m</div>
-        </td>
-        <td class="num">9</td>
-        <td class="num">203</td>
-        <td class="lastpost">by marika_m<br>2 hrs ago</td>
-      </tr>
-      <tr>
-        <td>
-          <div class="ttitle"><a href="thread-unavailable.html">PSA: stop using vinegar on corroded traces, here's what it actually does long-term</a></div>
-          <div class="tmeta">started by hector_skull_89</div>
-        </td>
-        <td class="num">34</td>
-        <td class="num">9,876</td>
-        <td class="lastpost">by unvecchio!<br>5 days ago</td>
-      </tr>
-      <tr>
-        <td>
-          <div class="ttitle"><a href="thread-unavailable.html">Restoration log: bringing a dead TRS-80 board back to life (multi-part)</a></div>
-          <div class="tmeta">started by matthieu616</div>
-        </td>
-        <td class="num">42</td>
-        <td class="num">7,220</td>
-        <td class="lastpost">by claudia_sm<br>1 week ago</td>
-      </tr>
-    </table>
-  </div>
+  </section>
 
-  <div style="height:14px"></div>
-
-  <div class="panel">
-    <div class="panel-head" style="--accent:#7a4fa0">
-      <span><span class="folder-icon" style="--fc:#7a4fa0"></span> Marketplace &amp; Trades</span>
-      <span class="sub">buy, sell, trade — read the rules before posting</span>
+  <!-- MERCH -->
+  <section id="merch">
+    <div class="wrap">
+      <div class="r">
+        <p class="eyebrow">Merch</p>
+        <h2 class="glitch" data-text="Merch">Merch</h2>
+      </div>
+      <div class="merch" id="merchGrid"></div>
+      <div class="buy r">
+        <p>Make it yours: send us a DM on Instagram or write us an email.</p>
+        <div class="row" id="buyRow"></div>
+      </div>
     </div>
-    <table class="boardlist">
-      <tr>
-        <th style="width:auto">Topic</th>
-        <th class="num">Replies</th>
-        <th class="num">Views</th>
-        <th class="lastpost">Last Post</th>
-      </tr>
-      <tr>
-        <td>
-          <div class="ttitle"><a href="thread-unavailable.html">WTB: Soviet-era K155 logic chips, will pay shipping, need 12</a></div>
-          <div class="tmeta">started by danio111</div>
-        </td>
-        <td class="num">5</td>
-        <td class="num">340</td>
-        <td class="lastpost">by danio111<br>3 days ago</td>
-      </tr>
-      <tr>
-        <td>
-          <div class="ttitle"><a href="thread-unavailable.html">FS: box lot of untested boards from an estate clearance, local pickup only</a></div>
-          <div class="tmeta">started by unvecchio!</div>
-        </td>
-        <td class="num">8</td>
-        <td class="num">610</td>
-        <td class="lastpost">by marika_m<br>6 days ago</td>
-      </tr>
-    </table>
-  </div>
+  </section>
 
-  <div style="height:14px"></div>
-
-  <div class="panel">
-    <div class="panel-head" style="--accent:#4a6e8f">
-      <span><span class="folder-icon" style="--fc:#4a6e8f"></span> General Discussion</span>
-      <span class="sub">everything else</span>
+  <!-- CONTACTS -->
+  <section id="contacts">
+    <div class="wrap">
+      <div class="r">
+        <p class="eyebrow">Contacts</p>
+        <h2 class="glitch" data-text="Contacts">Contacts</h2>
+      </div>
+      <div class="contacts">
+        <div class="ccard wide r" id="bookingCard">
+          <div class="k">Booking &amp; press</div>
+          <h3 class="agname" id="agencyName"></h3>
+          <div class="aglines">
+            <div class="agl"><span class="k">Booking</span><a class="mail" data-mail="booking" href="#"></a></div>
+            <div class="agl"><span class="k">Press office</span><a class="mail" data-mail="press" href="#"></a></div>
+          </div>
+        </div>
+        <div class="ccard wide r" data-wrap="social">
+          <div class="k">Red Masquerade</div>
+          <div class="socialrow" id="socials"></div>
+        </div>
+      </div>
     </div>
-    <table class="boardlist">
-      <tr>
-        <th style="width:auto">Topic</th>
-        <th class="num">Replies</th>
-        <th class="num">Views</th>
-        <th class="lastpost">Last Post</th>
-      </tr>
-      <tr>
-        <td>
-          <div class="ttitle"><a href="thread-unavailable.html">kernel panic loop on an old industrial control PC, anyone dealt with this?</a></div>
-          <div class="tmeta">started by matthieu616</div>
-        </td>
-        <td class="num">6</td>
-        <td class="num">188</td>
-        <td class="lastpost">by unvecchio!<br>4 days ago</td>
-      </tr>
-      <tr>
-        <td>
-          <div class="ttitle"><a href="thread-unavailable.html">Site rules — please read before posting field finds</a></div>
-          <div class="tmeta">started by hector_skull_89</div>
-        </td>
-        <td class="num">2</td>
-        <td class="num">19,204</td>
-        <td class="lastpost">by hector_skull_89<br>4 yrs ago</td>
-      </tr>
-      <tr>
-        <td>
-          <div class="ttitle"><a href="thread-unavailable.html">Anyone else's account showing login attempts they didn't make?</a></div>
-          <div class="tmeta">started by gae_8</div>
-        </td>
-        <td class="num">15</td>
-        <td class="num">1,822</td>
-        <td class="lastpost">by hector_skull_89<br>5 days ago</td>
-      </tr>
-      <tr>
-        <td>
-          <div class="ttitle"><a href="thread-unavailable.html">New member, found this board a week ago through a search, hi all</a></div>
-          <div class="tmeta">started by marika_m</div>
-        </td>
-        <td class="num">4</td>
-        <td class="num">340</td>
-        <td class="lastpost">by marika_m<br>3 weeks ago</td>
-      </tr>
-    </table>
-  </div>
+  </section>
+</main>
 
-  <div class="webring-row disclaimer-row">
-    <p class="disclaimer-text">All content on this site &mdash; usernames, threads, replies, and images &mdash; is fictional, written and built as part of the narrative for Red Masquerade's concept album <b>&ldquo;A Quiet Collapse.&rdquo;</b> Any resemblance to real people, places, incidents, or missing persons is coincidental and unintended. Nothing on this page documents a real event.</p>
-  </div>
+<div class="lightbox" id="lb" role="dialog" aria-label="Booklet page"><button class="chip x" id="lbX">Close</button><img id="lbImg" alt=""></div>
 
-  <div class="sitefoot">
-    &copy; 2004&ndash;2026 A Quiet Collapse &middot; Powered by NexusBoard v3.1.4<br>
-    Page generated in 0.041 seconds &middot; 9 queries
-    <div class="construction-row">
-      <img src="images/ui/construction.gif" width="220" height="22" alt="site under construction">
-    </div>
-  </div>
+<footer>
+  <div class="wrap">© <span id="year"></span> Red Masquerade · Bologna, Italy</div>
+</footer>
 
-</div>
+<script src="assets/js/main.js"></script>
+<script type="module" src="assets/js/app.js"></script>
 </body>
 </html>
