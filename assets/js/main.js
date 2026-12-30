@@ -108,6 +108,25 @@
   (function(){
     const intro=$("#logoVid"), idle=$("#logoIdle"); if(!intro||!idle) return;
     if(matchMedia("(prefers-reduced-motion: reduce)").matches){ intro.removeAttribute("autoplay"); intro.pause(); return; }
+    // Fallback: if the browser refuses to autoplay video (e.g. iOS Low Power Mode, data saver),
+    // show the same animation as GIFs (intro once, then the idle loop), which those modes still animate.
+    let started=false;
+    intro.addEventListener("playing",()=>{ started=true; },{once:true});
+    const gifFallback=()=>{
+      if(started) return; started=true;
+      const lv=intro.parentNode, img=new Image();
+      img.alt="Red Masquerade"; img.decoding="async";
+      img.onload=()=>{
+        lv.querySelectorAll("video").forEach(v=>{ v.pause(); v.remove(); });
+        lv.append(img);
+        const idleGif=new Image(); idleGif.src="assets/logo-idle.gif";             // preload while the intro plays
+        setTimeout(()=>{ img.src=idleGif.src; },3200);                              // same hand-off time as the videos
+      };
+      img.src="assets/logo-intro.gif";
+    };
+    intro.muted=true;                                                               // some iOS versions need the property, not just the attribute
+    const pp=intro.play(); if(pp&&pp.catch) pp.catch(gifFallback);
+    setTimeout(()=>{ if(!started && intro.paused) gifFallback(); },2500);
     intro.addEventListener("ended",()=>{
       idle.currentTime=0;
       const p=idle.play(); const swap=()=>intro.classList.add("done");
