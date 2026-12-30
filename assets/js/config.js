@@ -2,7 +2,7 @@
   const LINKS = {
     instagram: "https://www.instagram.com/redmasquerade_band/",
     facebook:  "https://www.facebook.com/RedMasqueradeOFFICIAL",
-    spotify:   ""    // optional, shown in the landing
+    spotify:   "https://open.spotify.com/artist/3tTzLQoYcD6D0aXv7kHALu"
   };
 
   // Email addresses are stored encoded (Base64 of the reversed address) so that scrapers
