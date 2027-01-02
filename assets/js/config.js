@@ -18,7 +18,7 @@
 
   const AGENCY = {
     name: "Rock On Agency",
-    url:  ""         // agency website (optional)
+    url:  "https://www.rockonagency.com"
   };
 
   // Members: photo in assets/members/ (3:4)
